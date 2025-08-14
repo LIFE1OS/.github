@@ -1,0 +1,4 @@
+.env
+*.pem
+aws-keys.txt
+aws_secret.txt
